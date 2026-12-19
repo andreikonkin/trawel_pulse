@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "trawel-pulse",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Your travel account in the assistant: moves, days by country, tax residence, citizenship goals and visas, plus travel safety, visa rules, emergency numbers and cheap flights.",
   "author": {
     "name": "Andrei Konkin",
@@ -94,7 +94,7 @@
         }
       },
       "publication": {
-        "release_notes": "1.0.3: remove bundled image assets and their references for directory review; disclose Aviasales affiliate booking links. MCP endpoint and tool permissions are unchanged."
+        "release_notes": "1.0.4: simplify the package overview for directory review. Retains the Aviasales affiliate disclosure and the existing travel tools."
       }
     }
   }

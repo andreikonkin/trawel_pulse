@@ -10,9 +10,8 @@ The latest tool set also provides the citizenship catalog (44 countries, 66 prog
 
 ## What's in the plugin
 
-- **The Trawel Pulse MCP server**, `https://trawelpulse.com/mcp`: the same HTTPS address in `mcp.json` and `.mcp.json`, independent of the package version. No local MCP server is required.
-- **A skill**, `skills/trawel-pulse/SKILL.md`: how to enter trips as moves and answer from the account.
-- The same server for ChatGPT and Codex (`plugin.json`, `mcp.json`, [Agent Plugins](https://agent-plugins.org)).
+- A connection to the Trawel Pulse service, shared by compatible assistants.
+- A travel account skill that explains how to enter trips as moves and answer from the account.
 
 ## Affiliate disclosure
 
