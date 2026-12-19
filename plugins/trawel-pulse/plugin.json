@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "trawel-pulse",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Your travel account in the assistant: moves, days by country, tax residence, citizenship goals and visas, plus travel safety, visa rules, emergency numbers and cheap flights.",
   "author": {
     "name": "Andrei Konkin",
@@ -41,9 +41,7 @@
           "How many more days may I stay in the UK this year?",
           "When can I apply for Cypriot citizenship?"
         ],
-        "brandColor": "#0052FF",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "brandColor": "#0052FF"
       },
       "review": {
         "test_cases": {
@@ -96,7 +94,7 @@
         }
       },
       "publication": {
-        "release_notes": "1.0.2: the skill covers the new tools: citizenship by residence programmes (list_citizenship_programs, get_citizenship_program, calculate_citizenship), personal limits of days abroad (set_travel_limit, travel_planning in get_days), switching years in the calendar view, and cards to share (show_card)."
+        "release_notes": "1.0.3: remove bundled image assets and their references for directory review; disclose Aviasales affiliate booking links. MCP endpoint and tool permissions are unchanged."
       }
     }
   }

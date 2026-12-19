@@ -79,4 +79,8 @@ The assistant sees and changes your moves, visas, goals and limits, and makes a 
 - `plugin.json` and `mcp.json` ([Agent Plugins](https://agent-plugins.org)) for ChatGPT and Codex;
 - `.claude-plugin/plugin.json` and `.mcp.json` for Claude Code.
 
-It holds the server's address, a skill on how to use it, and the icon. The marketplaces are `.claude-plugin/marketplace.json` and `.agents/plugins/marketplace.json`.
+It holds the server's address and a skill on how to use it. The package contains no bundled images or fonts. The marketplaces are `.claude-plugin/marketplace.json` and `.agents/plugins/marketplace.json`.
+
+## Affiliate disclosure
+
+Flight-search results from `cheapest_flights` include Aviasales affiliate booking links. Trawel Pulse may earn a commission when you book through these links. Fares are ranked by price, not commission.

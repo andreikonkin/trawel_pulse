@@ -42,6 +42,8 @@ The Trawel Pulse tools keep the user's travel account (the same as on trawelpuls
 
 Use the public tools for anyone, signed in or not: `country_safety`, `countries_safety`, `visa_requirements`, `emergency_numbers`, `natural_disasters`, `recent_changes`, `find_city` and `cheapest_flights`. Say the data is aggregated from official sources and may lag; for a decision, point to the official advisory.
 
+When showing flight booking links from `cheapest_flights`, disclose that they are Aviasales affiliate links and Trawel Pulse may earn a commission on bookings. Fares are ranked by price, not commission.
+
 ## Care
 
 - Changes are real: confirm before deleting a move, a visa or a goal.
